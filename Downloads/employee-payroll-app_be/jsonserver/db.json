@@ -1,0 +1,7 @@
+{
+  "employees": [
+    { "id": 1, "name": "Bill Gates", "salary": 200000.0, "department": "Engineering" },
+    { "id": 2, "name": "Mark Zuckerberg", "salary": 150000.0, "department": "Product" },
+    { "id": 3, "name": "Sundar Pichai", "salary": 300000.0, "department": "Management" }
+  ]
+}
